@@ -260,6 +260,8 @@
                     <p class="countdown-item">
                         To Christmas: <span id="christmas-countdown" class="font-bold text-primary dark:text-primary-dark">--</span> days
                     </p>
+                    <p class="countdown-item">
+                        To Lunar New Year: <span id="cny-countdown" class="font-bold text-primary dark:text-primary-dark">--</span> days
 
                     <p class="countdown-item">
                         Since June 19th, 2025: <span id="june-countup" class="font-bold text-primary dark:text-primary-dark">--</span> days
@@ -571,6 +573,8 @@
 
             const christmasEl = document.getElementById('christmas-countdown');
             if (christmasEl) christmasEl.textContent = getDaysUntil(12, 25); // Dec 25
+            const christmasEl = document.getElementById('christmas-countdown');
+            if (cnyEl) cnyEl.textContent = getDaysUntil(02, 06); // Feb 6
 
             // 3. Since June 19th, 2025 Count-up (Day-only)
             const june19th2025 = new Date('2025-06-19T00:00:00');
